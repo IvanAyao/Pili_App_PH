@@ -1,11 +1,11 @@
 {
  "dataset": "executive",
  "source_url": "https://www.wikidata.org/",
- "scraped_at": "2026-11-22T23:48:12+00:00",
+ "scraped_at": "2026-11-30T00:19:50+00:00",
  "count": 32,
  "method": "public",
  "source_label": "Wikidata (public, CC0)",
- "fetched_at": "2026-11-22T23:48:12+00:00",
+ "fetched_at": "2026-11-30T00:19:50+00:00",
  "records": [
   {
    "id": "president-nationwide-bongbong-marcos",

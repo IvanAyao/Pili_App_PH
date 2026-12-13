@@ -1,11 +1,11 @@
 {
  "dataset": "executive",
  "source_url": "https://www.wikidata.org/",
- "scraped_at": "2026-11-30T00:19:50+00:00",
- "count": 32,
+ "scraped_at": "2026-12-13T18:37:10+00:00",
+ "count": 33,
  "method": "public",
  "source_label": "Wikidata (public, CC0)",
- "fetched_at": "2026-11-30T00:19:50+00:00",
+ "fetched_at": "2026-12-13T18:37:10+00:00",
  "records": [
   {
    "id": "president-nationwide-bongbong-marcos",
@@ -292,7 +292,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "José Paciano Laurel y García was a Filipino politician, lawyer, and judge, who served as the president of the Second Philippine Republic from 1943 to 1945, which was a Japanese puppet state during World War II.",
+   "summary": "Jose Paciano Laurel y García was a Filipino politician, lawyer, and judge, who served as the president of the Second Philippine Republic from 1943 to 1945, which was a Japanese puppet state during World War II.",
    "summary_source": "https://en.wikipedia.org/wiki/Jose_P._Laurel",
    "laws_note": "before_data"
   },
@@ -897,7 +897,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "María Corazón \"Cory\" Sumulong Cojuangco-Aquino was a Filipino politician who served as the 11th president of the Philippines, serving from 1986 to 1992. The first female president in Philippine history, Aquino was the most prominent figure of the 1986 People Power Revolution, a non-violent movement which ended the two-decade rule of President Ferdinand Marcos and led to the establishment of the current democratic Fifth Philippine Republic. She has been regarded by media outlets as the \"Mother of Democracy\".",
+   "summary": "María Corazón \"Cory\" Sumulong Cojuangco-Aquino was the 11th president of the Philippines, serving from 1986 to 1992, and the first woman to hold office. She was the most prominent figure of the 1986 People Power Revolution, a non-violent movement which ended the two-decade rule of President Ferdinand Marcos and led to the establishment of the current democratic Fifth Philippine Republic. She has been regarded by media outlets as the \"Mother of Democracy\".",
    "summary_source": "https://en.wikipedia.org/wiki/Corazon_Aquino",
    "laws_note": "before_data"
   },
@@ -1134,7 +1134,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Maria Gloria Macaraeg Macapagal-Arroyo, often referred to as PGMA or GMA, is a Filipino academic and politician who served as the 14th president of the Philippines from 2001 to 2010. She is the longest-serving president since Ferdinand Marcos. Before her presidency, she was the 10th vice president of the Philippines from 1998 to 2001 under President Joseph Estrada, becoming the first female vice president. She was also a senator from 1992 to 1998. After her presidency, she was elected as the representative of Pampanga's 2nd district in 2010 and continues to serve in this role. She also served as the speaker of the House from 2018 to 2019, becoming the first woman to hold the office and lead in either chamber of Congress, and as deputy speaker from 2016 to 2017 and 2022 to 2023. Alongside former President Sergio Osmeña, she is one of only two Filipinos to hold at least three of the four highest offices: vice president, president, and house speaker.",
+   "summary": "Maria Gloria Macaraeg Macapagal-Arroyo, often referred to as PGMA or GMA, is a Filipino academic and politician who served as the 14th president of the Philippines from 2001 to 2010. She is the longest-serving president since Ferdinand Marcos. Before her presidency, she was the 10th Vice President of the Philippines from 1998 to 2001 under President Joseph Estrada, becoming the first female vice president. She was also a senator from 1992 to 1998. After her presidency, she was elected as the representative of Pampanga's 2nd district in 2010 and continues to serve in this role. She also served as the speaker of the House from 2018 to 2019, becoming the first woman to hold the office and lead in either chamber of Congress, and as deputy speaker from 2016 to 2017 and 2022 to 2023. Alongside former President Sergio Osmeña, she is one of only two Filipinos to hold at least three of the four highest offices: vice president, president, and house speaker.",
    "summary_source": "https://en.wikipedia.org/wiki/Gloria_Macapagal_Arroyo",
    "laws_signed": 39,
    "laws_lapsed": 13,
@@ -1218,7 +1218,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Benigno Simeon \"Noynoy\" Cojuangco Aquino III, also known colloquially as PNoy, was the 15th president of the Philippines, serving from 2010 to 2016. A member of the Liberal Party, he was the son of assassinated politician Ninoy Aquino and 11th president Corazon Aquino, and a fourth-generation politician as part of the Aquino family of Tarlac.",
+   "summary": "Benigno Simeon Cojuangco Aquino III, nicknamed Noynoy and PNoy, was the 15th president of the Philippines, serving from 2010 to 2016. A member of the Liberal Party, he was the son of assassinated politician Ninoy Aquino and 11th president Corazon Aquino, and a fourth-generation politician as part of the Aquino family of Tarlac.",
    "summary_source": "https://en.wikipedia.org/wiki/Benigno_Aquino_III",
    "laws_signed": 338,
    "laws_lapsed": 6,
@@ -1374,6 +1374,49 @@
    "successive_terms": 1,
    "summary": "Sara Zimmerman Duterte-Carpio, commonly known as Inday Sara, is a Filipino lawyer and politician who is the 15th and current vice president of the Philippines. She is the third female vice president, the third vice president to come from Mindanao, and the youngest ever Philippine vice president. A daughter of the 16th president Rodrigo Duterte. She previously served as the mayor of Davao City from 2010 to 2013, and from 2016 to 2022. She was also Davao City's vice mayor from 2007 to 2010.",
    "summary_source": "https://en.wikipedia.org/wiki/Sara_Duterte"
+  },
+  {
+   "id": "vice-president-nationwide-mariano-trias",
+   "name": "Mariano Trias",
+   "position": "Vice President of the Philippines",
+   "level": "vice_president",
+   "party": "Katipunan",
+   "district": "Nationwide",
+   "region": "",
+   "province": "",
+   "lgu": "",
+   "barangay": "",
+   "photo": "http://commons.wikimedia.org/wiki/Special:FilePath/Mariano%20Trias%20portrait.jpg?width=300",
+   "profile_url": "https://en.wikipedia.org/wiki/Mariano_Tr%C3%ADas",
+   "contact": "",
+   "source": "Wikidata (public, CC0)",
+   "source_url": "https://www.wikidata.org/wiki/Q247632",
+   "details": {
+    "took_office": "1897-03-22",
+    "term": "1897–1897",
+    "born": "1868-10-12"
+   },
+   "source_type": "public",
+   "current": false,
+   "terms": [
+    {
+     "start": "1897-03-22",
+     "end": "1897-11-02",
+     "ordinal": ""
+    }
+   ],
+   "ordinal": "",
+   "career": [
+    {
+     "title": "Vice President of the Philippines",
+     "place": "",
+     "start": "1897-03-22",
+     "end": "1897-11-02"
+    }
+   ],
+   "successive_terms": 1,
+   "summary": "Mariano Trías y Closas is considered to be the first de facto Philippine Vice President of that revolutionary government established at the Tejeros Convention - an assembly of Philippine revolutionary leaders that elected officials of the revolutionary movement against the colonial government of Spain. When that assembly broke into factions, a truce known as the Pact of Biak-na-Bato was signed by the group and also recognized the elected officials and Trias as the vice president of Emilio Aguinaldo, who is also considered to be the first President of the Philippines. With the promulgation of the Malolos Constitution by the Malolos Convention, the First Philippine Republic was born. Under the Aguinaldo administration, Trias served in the cabinet initially as Secretary of Finance and, later, as Secretary of War.",
+   "summary_source": "https://en.wikipedia.org/wiki/Mariano_Tr%C3%ADas"
   },
   {
    "id": "vice-president-nationwide-sergio-osmena",
@@ -2141,7 +2184,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Maria Gloria Macaraeg Macapagal-Arroyo, often referred to as PGMA or GMA, is a Filipino academic and politician who served as the 14th president of the Philippines from 2001 to 2010. She is the longest-serving president since Ferdinand Marcos. Before her presidency, she was the 10th vice president of the Philippines from 1998 to 2001 under President Joseph Estrada, becoming the first female vice president. She was also a senator from 1992 to 1998. After her presidency, she was elected as the representative of Pampanga's 2nd district in 2010 and continues to serve in this role. She also served as the speaker of the House from 2018 to 2019, becoming the first woman to hold the office and lead in either chamber of Congress, and as deputy speaker from 2016 to 2017 and 2022 to 2023. Alongside former President Sergio Osmeña, she is one of only two Filipinos to hold at least three of the four highest offices: vice president, president, and house speaker.",
+   "summary": "Maria Gloria Macaraeg Macapagal-Arroyo, often referred to as PGMA or GMA, is a Filipino academic and politician who served as the 14th president of the Philippines from 2001 to 2010. She is the longest-serving president since Ferdinand Marcos. Before her presidency, she was the 10th Vice President of the Philippines from 1998 to 2001 under President Joseph Estrada, becoming the first female vice president. She was also a senator from 1992 to 1998. After her presidency, she was elected as the representative of Pampanga's 2nd district in 2010 and continues to serve in this role. She also served as the speaker of the House from 2018 to 2019, becoming the first woman to hold the office and lead in either chamber of Congress, and as deputy speaker from 2016 to 2017 and 2022 to 2023. Alongside former President Sergio Osmeña, she is one of only two Filipinos to hold at least three of the four highest offices: vice president, president, and house speaker.",
    "summary_source": "https://en.wikipedia.org/wiki/Gloria_Macapagal_Arroyo"
   },
   {

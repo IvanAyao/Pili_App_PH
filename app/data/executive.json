@@ -1,11 +1,11 @@
 {
  "dataset": "executive",
  "source_url": "https://www.wikidata.org/",
- "scraped_at": "2026-12-13T18:37:10+00:00",
+ "scraped_at": "2026-12-27T18:35:08+00:00",
  "count": 33,
  "method": "public",
  "source_label": "Wikidata (public, CC0)",
- "fetched_at": "2026-12-13T18:37:10+00:00",
+ "fetched_at": "2026-12-27T18:35:08+00:00",
  "records": [
   {
    "id": "president-nationwide-bongbong-marcos",
@@ -213,87 +213,6 @@
    "successive_terms": 1,
    "summary": "Manuel Luis Quezon y Molina, also known by his initials MLQ, was a Filipino lawyer, statesman, soldier, and politician who served as the second president of the Philippines from 1935 until his death in 1944. He was the first Filipino to head a government of the entire Philippines and is considered the second president of the Philippines after Emilio Aguinaldo (1899–1901), whom Quezon defeated in the 1935 presidential election. Quezon City, a city in Metro Manila and Quezon Province, are named after him.",
    "summary_source": "https://en.wikipedia.org/wiki/Manuel_L._Quezon",
-   "laws_note": "before_data"
-  },
-  {
-   "id": "president-nationwide-jose-paciano-laurel",
-   "name": "José Paciano Laurel",
-   "position": "President of the Philippines",
-   "level": "president",
-   "party": "Nacionalista Party",
-   "district": "Nationwide",
-   "region": "",
-   "province": "",
-   "lgu": "",
-   "barangay": "",
-   "photo": "http://commons.wikimedia.org/wiki/Special:FilePath/Jose%20P.%20Laurel.jpg?width=300",
-   "profile_url": "https://en.wikipedia.org/wiki/Jose_P._Laurel",
-   "contact": "",
-   "source": "Wikidata (public, CC0)",
-   "source_url": "https://www.wikidata.org/wiki/Q360113",
-   "details": {
-    "took_office": "1943-10-14",
-    "term": "1943–1945",
-    "born": "1891-03-09",
-    "prior_experience": "Member of the Senate of the Philippines (1925–1931); majority leader of the Senate of the Philippines (1928–1931); Associate Justice of the Supreme Court of the Philippines (1936–1942); Secretary of Justice (1941–1942); Secretary of the Interior and Local Government (1942–1943); Member of the Senate of the Philippines (1951–1957)"
-   },
-   "source_type": "public",
-   "current": false,
-   "terms": [
-    {
-     "start": "1943-10-14",
-     "end": "1945-08-17",
-     "ordinal": "3"
-    }
-   ],
-   "ordinal": "3",
-   "career": [
-    {
-     "title": "Member of the Senate of the Philippines",
-     "place": "",
-     "start": "1925-01-01",
-     "end": "1931-01-01"
-    },
-    {
-     "title": "majority leader of the Senate of the Philippines",
-     "place": "",
-     "start": "1928-01-01",
-     "end": "1931-01-01"
-    },
-    {
-     "title": "Associate Justice of the Supreme Court of the Philippines",
-     "place": "",
-     "start": "1936-02-29",
-     "end": "1942-02-05"
-    },
-    {
-     "title": "Secretary of Justice",
-     "place": "",
-     "start": "1941-12-24",
-     "end": "1942-12-04"
-    },
-    {
-     "title": "Secretary of the Interior and Local Government",
-     "place": "",
-     "start": "1942-12-04",
-     "end": "1943-10-14"
-    },
-    {
-     "title": "President of the Philippines",
-     "place": "",
-     "start": "1943-10-14",
-     "end": "1945-08-17"
-    },
-    {
-     "title": "Member of the Senate of the Philippines",
-     "place": "",
-     "start": "1951-12-30",
-     "end": "1957-12-30"
-    }
-   ],
-   "successive_terms": 1,
-   "summary": "Jose Paciano Laurel y García was a Filipino politician, lawyer, and judge, who served as the president of the Second Philippine Republic from 1943 to 1945, which was a Japanese puppet state during World War II.",
-   "summary_source": "https://en.wikipedia.org/wiki/Jose_P._Laurel",
    "laws_note": "before_data"
   },
   {
@@ -571,7 +490,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Elpidio Rivera Quirino was the sixth president of the Philippines, serving from 1948 to 1953. As the second vice president from 1946 to 1948, he assumed the presidency upon the death of Manuel Roxas in 1948.",
+   "summary": "Elpidio Rivera Quirino was a Filipino politician and lawyer who served as the sixth president of the Philippines from 1948 to 1953. As the second vice president from 1946 to 1948, he assumed the presidency upon the death of Manuel Roxas in 1948.",
    "summary_source": "https://en.wikipedia.org/wiki/Elpidio_Quirino",
    "laws_note": "before_data"
   },
@@ -715,7 +634,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Carlos Polestico García, often referred to by his initials CPG, was the eighth president of the Philippines, serving from 1957 to 1961. He served as the fourth vice president of the Philippines from 1953 to 1957.",
+   "summary": "Carlos Polestico Garcia, often referred to by his initials CPG, was the eighth president of the Philippines, serving from 1957 to 1961. He served as the fourth vice president of the Philippines from 1953 to 1957.",
    "summary_source": "https://en.wikipedia.org/wiki/Carlos_P._Garcia",
    "laws_note": "before_data"
   },
@@ -1308,72 +1227,108 @@
    "laws_coverage": 84
   },
   {
-   "id": "vice-president-nationwide-sara-duterte",
-   "name": "Sara Duterte",
+   "id": "vice-president-nationwide-vicente-sotto-iii",
+   "name": "Vicente Sotto III",
    "position": "Vice President of the Philippines",
    "level": "vice_president",
-   "party": "Hugpong sa Tawong Lungsod",
+   "party": "Nationalist People's Coalition",
    "district": "Nationwide",
    "region": "",
    "province": "",
    "lgu": "",
    "barangay": "",
-   "photo": "http://commons.wikimedia.org/wiki/Special:FilePath/VPSD%20Official%20Photo%20%28cropped%29.jpg?width=300",
-   "profile_url": "https://en.wikipedia.org/wiki/Sara_Duterte",
+   "photo": "http://commons.wikimedia.org/wiki/Special:FilePath/Senator%20Vicente%20Sotto%20III%20%282025%29%20%28cropped%29.jpg?width=300",
+   "profile_url": "https://en.wikipedia.org/wiki/Tito_Sotto",
    "contact": "",
    "source": "Wikidata (public, CC0)",
-   "source_url": "https://www.wikidata.org/wiki/Q1491004",
+   "source_url": "https://www.wikidata.org/wiki/Q983315",
    "details": {
-    "took_office": "2022-06-30",
-    "term": "2022–2028",
-    "born": "1978-05-31",
-    "prior_experience": "deputy mayor (2007–2010); Mayor of Davao City (2010–2013); Mayor of Davao City (2016–2022); Secretary of Education (2022–2024)"
+    "took_office": "2026-12-23",
+    "term": "2026–2032",
+    "born": "1948-08-24",
+    "prior_experience": "Vice Mayor of Quezon City (1988–1992); Member of the Senate of the Philippines (1992–2004); Member of the Senate of the Philippines (2010–2022); majority leader of the Senate of the Philippines (2010–2013); minority leader of the Senate of the Philippines (2014–2015); majority leader of the Senate of the Philippines (2016–2018); President of the Senate of the Philippines (2018–2022); President of the Senate of the Philippines (2025–2025); Member of the Senate of the Philippines (2025–2026); majority leader of the Senate of the Philippines (?–present)"
    },
    "source_type": "public",
    "current": true,
    "terms": [
     {
-     "start": "2022-06-30",
+     "start": "2026-12-23",
      "end": "",
-     "ordinal": "15"
+     "ordinal": "16"
     }
    ],
-   "ordinal": "15",
+   "ordinal": "16",
    "career": [
     {
-     "title": "deputy mayor",
+     "title": "Vice Mayor of Quezon City",
      "place": "",
-     "start": "2007-01-01",
-     "end": "2010-01-01"
+     "start": "1988-02-02",
+     "end": "1992-01-01"
     },
     {
-     "title": "Mayor of Davao City",
+     "title": "Member of the Senate of the Philippines",
+     "place": "",
+     "start": "1992-06-30",
+     "end": "2004-06-30"
+    },
+    {
+     "title": "Member of the Senate of the Philippines",
      "place": "",
      "start": "2010-06-30",
-     "end": "2013-06-30"
-    },
-    {
-     "title": "Mayor of Davao City",
-     "place": "",
-     "start": "2016-06-30",
      "end": "2022-06-30"
     },
     {
-     "title": "Secretary of Education",
+     "title": "majority leader of the Senate of the Philippines",
      "place": "",
-     "start": "2022-06-30",
-     "end": "2024-06-19"
+     "start": "2010-07-26",
+     "end": "2013-07-23"
+    },
+    {
+     "title": "minority leader of the Senate of the Philippines",
+     "place": "",
+     "start": "2014-07-28",
+     "end": "2015-08-24"
+    },
+    {
+     "title": "majority leader of the Senate of the Philippines",
+     "place": "",
+     "start": "2016-07-25",
+     "end": "2018-05-21"
+    },
+    {
+     "title": "President of the Senate of the Philippines",
+     "place": "",
+     "start": "2018-05-22",
+     "end": "2022-06-30"
+    },
+    {
+     "title": "President of the Senate of the Philippines",
+     "place": "",
+     "start": "2025-06-30",
+     "end": "2025-09-05"
+    },
+    {
+     "title": "Member of the Senate of the Philippines",
+     "place": "",
+     "start": "2025-06-30",
+     "end": "2026-12-23"
     },
     {
      "title": "Vice President of the Philippines",
      "place": "",
-     "start": "2022-06-30",
+     "start": "2026-12-23",
+     "end": ""
+    },
+    {
+     "title": "majority leader of the Senate of the Philippines",
+     "place": "",
+     "start": "",
      "end": ""
     }
    ],
    "successive_terms": 1,
-   "summary": "Sara Zimmerman Duterte-Carpio, commonly known as Inday Sara, is a Filipino lawyer and politician who is the 15th and current vice president of the Philippines. She is the third female vice president, the third vice president to come from Mindanao, and the youngest ever Philippine vice president. A daughter of the 16th president Rodrigo Duterte. She previously served as the mayor of Davao City from 2010 to 2013, and from 2016 to 2022. She was also Davao City's vice mayor from 2007 to 2010.",
-   "summary_source": "https://en.wikipedia.org/wiki/Sara_Duterte"
+   "summary": "Vicente \"Tito\" Castelo Sotto III is a Filipino politician and television personality who has served as the 16th vice president of the Philippines since 2026. He assumed office following the impeachment trial of Sara Duterte. He is the oldest person to assume the vice presidency and the second person to assume the office without being directly elected, after Teofisto Guingona Jr. in 2001.",
+   "summary_source": "https://en.wikipedia.org/wiki/Tito_Sotto"
   },
   {
    "id": "vice-president-nationwide-mariano-trias",
@@ -1611,7 +1566,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Elpidio Rivera Quirino was the sixth president of the Philippines, serving from 1948 to 1953. As the second vice president from 1946 to 1948, he assumed the presidency upon the death of Manuel Roxas in 1948.",
+   "summary": "Elpidio Rivera Quirino was a Filipino politician and lawyer who served as the sixth president of the Philippines from 1948 to 1953. As the second vice president from 1946 to 1948, he assumed the presidency upon the death of Manuel Roxas in 1948.",
    "summary_source": "https://en.wikipedia.org/wiki/Elpidio_Quirino"
   },
   {
@@ -1758,7 +1713,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Carlos Polestico García, often referred to by his initials CPG, was the eighth president of the Philippines, serving from 1957 to 1961. He served as the fourth vice president of the Philippines from 1953 to 1957.",
+   "summary": "Carlos Polestico Garcia, often referred to by his initials CPG, was the eighth president of the Philippines, serving from 1957 to 1961. He served as the fourth vice president of the Philippines from 1953 to 1957.",
    "summary_source": "https://en.wikipedia.org/wiki/Carlos_P._Garcia"
   },
   {
@@ -2246,7 +2201,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Teofisto \"Tito\" Tayko Guingona Jr. is a Filipino statesman, lawyer and diplomat who served as the 11th vice president of the Philippines from 2001 to 2004, during the first term of President Gloria Macapagal Arroyo. Born in San Juan, he is a graduate of Ateneo de Manila University, where he was a working student.",
+   "summary": "Teofisto \"Tito\" Tayko Guingona Jr. is a Filipino statesman, lawyer, and diplomat who served as the 11th vice president of the Philippines from 2001 to 2004 under President Gloria Macapagal Arroyo. He assumed office following the Second EDSA Revolution and the ousting of President Joseph Estrada. He was the first vice president to assume office without being directly elected, a distinction held until Tito Sotto in 2026. At age 72, he was also the oldest person to assume the vice presidency until Sotto surpassed the record in 2026. Guingona concurrently served as secretary of foreign affairs.",
    "summary_source": "https://en.wikipedia.org/wiki/Teofisto_Guingona_Jr."
   },
   {
@@ -2339,7 +2294,7 @@
     }
    ],
    "successive_terms": 1,
-   "summary": "Jejomar \"Jojo\" Cabauatan Binay Sr. is a Filipino lawyer, politician and human rights activist who served as the 13th vice president of the Philippines from 2010 to 2016, under President Benigno Aquino III.",
+   "summary": "Jejomar \"Jojo\" Cabauatan Binay Sr. is a Filipino lawyer, retired politician and human rights activist who served as the 13th vice president of the Philippines from 2010 to 2016, under President Benigno Aquino III.",
    "summary_source": "https://en.wikipedia.org/wiki/Jejomar_Binay"
   },
   {
@@ -2353,7 +2308,7 @@
    "province": "",
    "lgu": "",
    "barangay": "",
-   "photo": "http://commons.wikimedia.org/wiki/Special:FilePath/VP%20Leni%20Robredo%20official%20portrait%20%28cropped%29.jpg?width=300",
+   "photo": "http://commons.wikimedia.org/wiki/Special:FilePath/Naga%20City%20Mayor%20Leni%20Robredo.jpg?width=300",
    "profile_url": "https://en.wikipedia.org/wiki/Leni_Robredo",
    "contact": "",
    "source": "Wikidata (public, CC0)",
@@ -2397,6 +2352,74 @@
    "successive_terms": 1,
    "summary": "Maria Leonor \"Leni\" Gerona Robredo is a Filipino lawyer, stateswoman and politician who has been serving as the 18th mayor of Naga since 2025, having previously served as the 14th vice president of the Philippines from 2016 to 2022 under President Rodrigo Duterte.",
    "summary_source": "https://en.wikipedia.org/wiki/Leni_Robredo"
+  },
+  {
+   "id": "vice-president-nationwide-sara-duterte",
+   "name": "Sara Duterte",
+   "position": "Vice President of the Philippines",
+   "level": "vice_president",
+   "party": "Hugpong sa Tawong Lungsod",
+   "district": "Nationwide",
+   "region": "",
+   "province": "",
+   "lgu": "",
+   "barangay": "",
+   "photo": "http://commons.wikimedia.org/wiki/Special:FilePath/VPSD%20Official%20Photo%20%28cropped%29.jpg?width=300",
+   "profile_url": "https://en.wikipedia.org/wiki/Sara_Duterte",
+   "contact": "",
+   "source": "Wikidata (public, CC0)",
+   "source_url": "https://www.wikidata.org/wiki/Q1491004",
+   "details": {
+    "took_office": "2022-06-30",
+    "term": "2022–2026",
+    "born": "1978-05-31",
+    "prior_experience": "deputy mayor (2007–2010); Mayor of Davao City (2010–2013); Mayor of Davao City (2016–2022); Secretary of Education (2022–2024)"
+   },
+   "source_type": "public",
+   "current": false,
+   "terms": [
+    {
+     "start": "2022-06-30",
+     "end": "2026-12-17",
+     "ordinal": "15"
+    }
+   ],
+   "ordinal": "15",
+   "career": [
+    {
+     "title": "deputy mayor",
+     "place": "",
+     "start": "2007-01-01",
+     "end": "2010-01-01"
+    },
+    {
+     "title": "Mayor of Davao City",
+     "place": "",
+     "start": "2010-06-30",
+     "end": "2013-06-30"
+    },
+    {
+     "title": "Mayor of Davao City",
+     "place": "",
+     "start": "2016-06-30",
+     "end": "2022-06-30"
+    },
+    {
+     "title": "Secretary of Education",
+     "place": "",
+     "start": "2022-06-30",
+     "end": "2024-06-19"
+    },
+    {
+     "title": "Vice President of the Philippines",
+     "place": "",
+     "start": "2022-06-30",
+     "end": "2026-12-17"
+    }
+   ],
+   "successive_terms": 1,
+   "summary": "Sara Zimmerman Duterte-Carpio, commonly known as Inday Sara, is a Filipino lawyer and former politician who served as the 15th vice president of the Philippines under President Bongbong Marcos from 2022 until her removal from office in 2026. The daughter of the 16th president Rodrigo Duterte, she is the leading figure of Dutertismo, the political ideology associated with her father. Duterte is the third female vice president, the third vice president to come from Mindanao, and the youngest person to become vice president.",
+   "summary_source": "https://en.wikipedia.org/wiki/Sara_Duterte"
   }
  ]
 }

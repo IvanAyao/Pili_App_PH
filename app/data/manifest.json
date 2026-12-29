@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T16:46:33+00:00",
+ "generated_at": "2026-12-29T16:46:47+00:00",
  "datasets": [
   {
    "key": "senate",
@@ -44,7 +44,7 @@
    "source": "DILG – Barangay Officials Directory",
    "source_url": "https://www.dilg.gov.ph/barangay-officials-directory",
    "count": 4784,
-   "scraped_at": "2026-12-28T16:46:30+00:00",
+   "scraped_at": "2026-12-29T16:46:47+00:00",
    "source_type": "official"
   },
   {
